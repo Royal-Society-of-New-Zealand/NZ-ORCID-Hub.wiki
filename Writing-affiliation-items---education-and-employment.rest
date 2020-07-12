@@ -1,7 +1,7 @@
 .. _writing_affiliation_items:
 
-Writing affiliation items
-^^^^^^^^^^^^^^^^^^^^^^^^^
+Writing affiliation items - education and employment
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 The task of writing affiliations is intended to be easy, i.e.,
 
