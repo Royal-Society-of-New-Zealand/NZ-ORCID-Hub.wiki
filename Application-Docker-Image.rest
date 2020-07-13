@@ -22,7 +22,7 @@ Usage
 #. Change the current directory: `cd NZ-ORCID-Hub`
 #. Create the environment configuration file **.env** from **.env.sample**
 #. Set up environment variables UID and GID: `export GID=$(id -g) UID`
-#. Generate SSL the server key and a self signed certificata in **.keys** directory, e.g., `cd .keys; ../gen-keys/genkey.sh dev.orcidhub.org.nz; cd -`
+#. Generate SSL the server key and a self signed certificate in **.keys** directory, e.g., `cd .keys; ../gen-keys/genkey.sh dev.orcidhub.org.nz; cd -`
 #. Create PostgreSQL and redis instance folders: `mkdir -p pgdata data/redis`
 #. Run application containers: `docker-compose up -d`
 #. Register a Hub administrator, e.g., `docker-compose exec app ./flask.sh cradmin -V rad42@mailinator.com` (more options available: `docker-compose exec app ./flask.sh cradmin --help`)
@@ -120,7 +120,7 @@ HTTPS_PORT                  alternative https port (default: *443*)
 ==========================  ==================
 
 If it's just a remnant of an earlier `docker-compose pull` or similar, a restart
-or killing the docker-proxy process will clear this isssue, e.g.,
+or killing the docker-proxy process will clear this issue, e.g.,
 
 .. code-block:: bash
 
