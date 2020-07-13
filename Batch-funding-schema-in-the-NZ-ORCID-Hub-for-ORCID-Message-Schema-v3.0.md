@@ -9,7 +9,7 @@ Examples can be found here: [**fundings.json**](_downloads/example_fundings.json
 
 The Hub will consume any json or YAML file complying to the following schema.  NB additional validation will be performed when the data is sent to ORCID, and any errors in the message will be reported in the item's status field in the Hub's UI or task report.
 
-## Fundings
+## Funding
 
 ### Properties
 Type | Description | Notes
@@ -31,7 +31,7 @@ Name | Type | Description | Notes
 **organization** | [**Organization**](#organization) | Container for elements describing the organization which awarded the funding | [required]
 **title** | [**FundingTitle**](#fundingtitle) | Container for the title(s) of the award/project | [required]
 **short-description** | **str** | An element for a few sentences describing the award/project, e.g., an abstract. | [optional]
-**amount** | [**Amount**](#amount) | Container for the value and currentcy of the award/project | [optional]
+**amount** | [**Amount**](#amount) | Container for the value and currency of the award/project | [optional]
 **type** | **str** | The type of funding | "AWARD", "CONTRACT", "GRANT" or "SALARY-AWARD" [required]
 **organization_defined_type** | [**FundingSubType**](#fundingsubtype) | Container for the organisation's category of funding | [optional]
 **start-date** | [**StartDate**](#startdate-and-enddate) | The date the funding began, given to any level of specificity | [optional, required if end date included]
@@ -218,7 +218,7 @@ Name | Type | Description | Notes
 **external-id-type** | **str** | The type of the given external identifier | see [here](https://pub.orcid.org/v2.0/identifiers) for supported identifier types [required]
 **external-id-value** | **str** | A reference to an external identifier to the award/project | [required]
 **external-id-url** | [**Url**](#url) | A container for the url value | [optional]
-**external-id-relationship** | **str** | The relationship of this identifier to the award/project | "SELF" or "PART-OF" [optional]
+**external-id-relationship** | **str** | The relationship of this identifier to the award/project | "SELF" [required] unless the identifier applies to a larger award, of which the project is part.
 
 [**back to Funding**](#funding)
 
