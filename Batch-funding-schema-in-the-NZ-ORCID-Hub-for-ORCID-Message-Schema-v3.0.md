@@ -292,4 +292,4 @@ Name | Type | Description | Notes
 
 [**back to Contributor**](#contributor)
 
-See the [ORCID V2.1 message schema for funding](https://github.com/ORCID/orcid-model/blob/master/src/main/resources/record_3.0/funding-3.0.xsd) for further explanation of what funding attributes and values ORCID accepts, and what they're intended to convey
+See the [ORCID V3.0 message schema for funding](https://github.com/ORCID/orcid-model/blob/master/src/main/resources/record_3.0/funding-3.0.xsd) for further explanation of what funding attributes and values ORCID accepts, and what they're intended to convey
