@@ -34,7 +34,7 @@ Name | Type | Description | Notes
 **amount** | [**Amount**](#amount) | Container for the value and currentcy of the award/project | [optional]
 **type** | **str** | The type of funding | "AWARD", "CONTRACT", "GRANT" or "SALARY-AWARD" [required]
 **organization_defined_type** | [**FundingSubType**](#fundingsubtype) | Container for the organisation's category of funding | [optional]
-**start-date** | [**StartDate**](#startdate-and-enddate) | The date the funding began, given to any level of specificity | [optional]
+**start-date** | [**StartDate**](#startdate-and-enddate) | The date the funding began, given to any level of specificity | [optional, required if end date included]
 **end-date** | [**EndDate**](#startdate-and-enddate) | The date the funding ended or will end, given to any level of specificity | [optional]
 **external-ids** | [**list[external-id]**](#externalid) | A non-repeatable container for identifiers of the funding | [optional]
 **url** | [**Url**](#url) | A link to the funding or funding output (appears in the user interface under "Alternate URL") | [optional]
