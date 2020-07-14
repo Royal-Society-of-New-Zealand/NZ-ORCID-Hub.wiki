@@ -1,1 +1,1 @@
-[ORCID Hub installation](hyperlink text to installation page)
+[ORCID Hub installation](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Installation)
