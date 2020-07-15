@@ -5,4 +5,4 @@ This wiki is the main source of documentation for those thinking about running a
 What is the Hub? | How do I install it? | How do I use it? (tech documentation) | How do I use it? (non tech user guides)
 ------------ | ------------- | ------------- | -------------
 **[About the Hub](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/What-is-the-Hub%3F)** | **[Setup Guide](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Setting-up-the-Hub)** | **[Technical documentation](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Technical-documentation)** | **Holding text for hyperlink**
-**An introduction to the Hub - why we built it and what it does** | **How to set up and run your own version of the Hub** | **Detailed technical documentation for using the Hub** | **Plain English user guides for non technical users**
+**An introduction to the Hub - why we built it and what it does** | **How to set up and run your own version of the Hub** | **Detailed technical documentation for using the Hub** | **Plain English guides for non technical users**
