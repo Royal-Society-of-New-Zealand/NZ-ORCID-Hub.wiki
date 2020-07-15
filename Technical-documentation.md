@@ -7,9 +7,9 @@ Getting your organisation's API credentials from ORCID<br/>
 Writing affiliation items to ORCID records<br/>
 Writing funding items to ORCID records<br/>
 Writing works items to ORCID records<br/>
-Writing peer- review items to ORCID records<br/>
+Writing peer-review items to ORCID records<br/>
 Writing research resources items to ORCID records<br/>
-Writing Researcher properties to ORCID records<br/>
+Writing researcher properties to ORCID records<br/>
 Writing research other external IDs to ORCID records<br/>
 Webhooks<br/>
 [ORCID API proxy](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/ORCID-API-proxy)<br/>
