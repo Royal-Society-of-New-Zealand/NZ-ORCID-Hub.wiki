@@ -4,3 +4,4 @@
 [Application docker image](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Application-Docker-Image)<br/>
 [VirtualBox setup](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/VirtualBox-Set-up)<br/>
 [Sendmail configuration](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Sendmail-configuration)<br/>
+[ORCID Hub DB recovery from backup](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Orcid-Hub-DB-Recovery-From-Backup)<br/>
