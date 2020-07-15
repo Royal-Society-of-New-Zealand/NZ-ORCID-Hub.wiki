@@ -1,2 +1,2 @@
-[ORCID Hub installation](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Installation)
-[Shibboleth installation and SP creation}(https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Shibboleth-installation-and-SP-Creation)
+[ORCID Hub installation](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Installation)<br/>
+[Shibboleth installation and SP creation](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Shibboleth-installation-and-SP-Creation)
