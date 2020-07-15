@@ -3,7 +3,7 @@ This page is for technically proficient users who understand APIs and the ORCID 
 hyperlink holding text for pages on : <br/>
 Hub Superuser guide<br/>
 Becoming a technical contact<br/>
-Customising your email messages <br/>
+[Customising your email messages](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Customising-your-email-messages) <br/>
 Getting your organisation's API credentials from ORCID<br/>
 Writing affiliation items to ORCID records<br/>
 Writing funding items to ORCID records<br/>
