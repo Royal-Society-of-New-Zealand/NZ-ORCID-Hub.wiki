@@ -1,3 +1,6 @@
+This page tells you how to set up your own version of the NZ ORCID Hub
+
+
 [ORCID Hub installation](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Installation)<br/>
 [Shibboleth installation and SP creation](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Shibboleth-installation-and-SP-Creation)<br/>
 [Development environment](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Development-Environment)<br/>
