@@ -2,4 +2,5 @@
 [Shibboleth installation and SP creation](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Shibboleth-installation-and-SP-Creation)<br/>
 [Development environment](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Development-Environment)<br/>
 [Application docker image](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Application-Docker-Image)<br/>
-[VirtualBox setup](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/VirtualBox-Set-up)
+[VirtualBox setup](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/VirtualBox-Set-up)<br/>
+[Sendmail configuration](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Sendmail-configuration)<br/>
