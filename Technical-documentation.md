@@ -12,7 +12,7 @@ Writing research resources items to ORCID records<br/>
 Writing Researcher properties to ORCID records<br/>
 Writing research other external IDs to ORCID records<br/>
 Webhooks<br/>
-ORCID API proxy<br/>
+[ORCID API proxy](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/ORCID-API-proxy)<br/>
 
 
 
