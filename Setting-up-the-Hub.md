@@ -6,4 +6,4 @@
 [Sendmail configuration](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Sendmail-configuration)<br/>
 [ORCID Hub DB recovery from backup](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Orcid-Hub-DB-Recovery-From-Backup)<br/>
 [PostgreSQL upgrade from version 9.6 to 10.x, -11.x](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/PostgreSQL-Upgrade-From-Version-9.6-to-10.x,-11.x)<br/>
-[Troubleshooting](
+[Troubleshooting](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Troubleshooting-for-setup)
