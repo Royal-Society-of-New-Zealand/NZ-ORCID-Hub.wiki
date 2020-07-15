@@ -11,7 +11,7 @@ Writing peer-review items to ORCID records<br/>
 Writing research resources items to ORCID records<br/>
 Writing researcher properties to ORCID records<br/>
 Writing research other external IDs to ORCID records<br/>
-Webhooks<br/>
+[Webhooks](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Webhooks)<br/>
 [ORCID API proxy](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/ORCID-API-proxy)<br/>
 
 
