@@ -6,7 +6,7 @@ Becoming a technical contact<br/>
 [Customising your email messages](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Customising-your-email-messages) <br/>
 Getting your organisation's API credentials from ORCID<br/>
 Writing affiliation items to ORCID records<br/>
-Writing funding items to ORCID records<br/>
+[Writing funding items to ORCID records](https://github.com/Royal-Society-of-New-Zealand/NZ-ORCID-Hub/wiki/Writing-funding-items)<br/>
 Writing works items to ORCID records<br/>
 Writing peer-review items to ORCID records<br/>
 Writing research resources items to ORCID records<br/>
