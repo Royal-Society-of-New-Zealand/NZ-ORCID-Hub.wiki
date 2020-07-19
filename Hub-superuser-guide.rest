@@ -3,7 +3,9 @@ How to use the Hub if you have superuser permissions.
 Add a new organisation to the Hub 
 ----------------------------------
 
-You will need an identifier for your organisation that is accepted by ORCID, such as GRID, RINGGOLD, Fundref.
+You will need an identifier for your organisation that is accepted by ORCID, such as GRID, RINGGOLD, Fundref. 
+
+Ideally, at this stage you will also know who is to be  the tech contact person for the organisation as their details can be added at this stage.
 
 Go to <Hub Admin>, <organisation setup>, <manage organisation data> then click <create> tab.
 
