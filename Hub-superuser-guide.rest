@@ -1,6 +1,6 @@
-How to use the Hub if you have superuser permissions.
+How to use the Hub if you have superuser permissions - for example if you a consortium lead, with many member organisations using the Hub.
 
-Add a new organisation to the Hub 
+Adding a new organisation to the Hub 
 ----------------------------------
 
 You will need an identifier for your organisation that is accepted by ORCID, such as GRID, RINGGOLD, Fundref. 
@@ -19,9 +19,18 @@ An org admin person can do all of the same activities in the Hub as a technical 
 
 To add an org admin go to <Hub Admin>, <onboard organisation>. Uncheck the 'technical contact' box and check the 'ORCID authentication box' (assuming this person will be using ORCID to authenticate in the Hub). Ensure that this person has already logged into their personal ORCID record and set their email address to be visible to 'trusted parties' from their ORCID account settings BEFORE you carry out this step. Click 'onboard'. This sends the person a Hub admin invitation. It will NOT change the technical contact person's name.
 
-Setting up a new technical contact person in the Hub
-----------------------------------------------------
 
+Changing admin rights for a person 
+----------------------------------
+Go to <Hub Admin>, <Users>. Search for the person whose tech/admin rights you wish to change. Once you find the person click the pencil icon to the left of their name. A new set of tabs appears. Select the 'organisation' tab. You can uncheck the admin box to remove admin rights for the person. You can also use this route to make a person a tech contact - if doing this, ensure that both 'admin' and 'tech contact' boxes are checked. SAVE.
+
+Inviting a new tech contact and revoking permissions for existing tech contact at the same time
+-----------------------------------------------------------------------------------------------
+Go to <Hub Admin>, <onboard organisation>. Add the new tech contact's name and email address (make sure the new tech contact has already logged into their personal ORCID record and set their email address to be visible to 'trusted parties' in their account settings. Check both the 'tech contact' box and the 'ORCID authentication' box. This sends two emails: one to the existing tech contact telling them they are no longer in the role (pre-warn them) and one to the new tech contact. SAVE.
+
+Setting up a new technical contact person in the Hub manually
+----------------------------------------------------
+You can also set a new technical contact manually. Go to <Hub Admin>, <Active organisations>. Search for the organisation - once found select the pencil icon to edit. Enter the name of the new technical contact in the last field. SAVE.
 
 
 
