@@ -1,0 +1,28 @@
+How to use the Hub if you have superuser permissions.
+
+Add a new organisation to the Hub 
+----------------------------------
+
+You will need an identifier for your organisation that is accepted by ORCID, such as GRID, RINGGOLD, Fundref.
+
+Go to <Hub Admin>, <organisation setup>, <manage organisation data> then click <create> tab.
+
+Fill in the fields in the form. NB 'is public' checkbox denotes whether the individual who will be technical contact has given their permission for their details to be made public, if your organisation makes your ORCID tech contact person's name publicly available.
+
+<save>
+
+Inviting a person to be technical contact for an organisation
+-------------------------------------------------------------
+
+Ideally, a new tech contact will play around in the Test Hub environment before using the production Hub so complete the following step in the Test Hub and ensure the tech contact understands how to use the Hub before setting them up in production Hub.
+
+Send the tech contact an invitation from the Hub from <Hub admin>, <onboard organisation>. Remind themn that they must log into their own personal ORCID record and set their email address (that they will use in the Hub) to be visible to 'trusted parties' from within their account settings in ORCID. 
+
+Send the person an invitation to 
+
+
+
+
+
+
+
