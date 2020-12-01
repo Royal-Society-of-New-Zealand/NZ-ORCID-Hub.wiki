@@ -26,7 +26,7 @@ Go to <Hub Admin>, <Users>. Search for the person whose tech/admin rights you wi
 
 Inviting a new tech contact and revoking permissions for existing tech contact at the same time
 -----------------------------------------------------------------------------------------------
-Go to <Hub Admin>, <onboard organisation>. Add the new tech contact's name and email address (make sure the new tech contact has already logged into their personal ORCID record and set their email address to be visible to 'trusted parties' in their account settings. Check both the 'tech contact' box and the 'ORCID authentication' box. This sends two emails: one to the existing tech contact telling them they are no longer in the role (pre-warn them) and one to the new tech contact. SAVE.
+Go to <Hub Admin>, <onboard organisation>. Add the new tech contact's name and email address (make sure the new tech contact has already logged into their personal ORCID record and set their email address to be visible to 'trusted parties' in their account settings). Check both the 'tech contact' box and the 'ORCID authentication' box. This sends two emails: one to the existing tech contact telling them they are no longer in the role (pre-warn them) and one to the new tech contact. SAVE.
 
 Setting up a new technical contact person in the Hub manually
 ----------------------------------------------------
