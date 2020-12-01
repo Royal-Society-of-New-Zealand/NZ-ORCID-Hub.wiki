@@ -32,9 +32,11 @@ Setting up a new technical contact person in the Hub manually
 ----------------------------------------------------
 You can also set a new technical contact manually. Go to <Hub Admin>, <Active organisations>. Search for the organisation - once found select the pencil icon to edit. Enter the name of the new technical contact in the last field. SAVE.
 
-
-
-
+Add a replacement email template - then revert back to the existing one when you have finished
+----------------------------------------------------------------------------------------------
+Go to <settings>, <customise email>, <template>. Check the 'pre-fill' box then strip out the existing template message and add your own. Note that there must be a hyperlink (see notes under the box about fields).
+SAVE and send yourself a test message to check you are happy with it.
+To revert back to your original message, delete you text and check the 'prefill' box. SAVE
 
 
 
